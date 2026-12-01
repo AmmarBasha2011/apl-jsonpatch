@@ -1,0 +1,20 @@
+{
+  "name": "jsonpatch",
+  "package": "jsonpatch",
+  "version": "1.0.0",
+  "title": "مكتبة jsonpatch — ترقيع JSON للغة APL",
+  "description": "ترقيع JSON. كلمات عربية للغة APL تلف حزمة jsonpatch.",
+  "entry": "jsonpatch_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jsonpatch"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jsonpatch"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jsonpatch"
+}
