@@ -1,3 +1,5 @@
+Last updated: 2026-12-01
+
 # مكتبة jsonpatch للغة APL
 
 ترقيع JSON. كلمات عربية للغة APL تلف حزمة Python الحقيقية `jsonpatch`.
